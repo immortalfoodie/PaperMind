@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Hugging Face model cache (large files, ~1.5GB+)
+.cache/
+*.bin
+*.safetensors
+
+# gTTS / audio temp
+*.mp3
+
+# Active learning dataset (user-private)
+feedback_dataset.jsonl
+
+# Streamlit
+.streamlit/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Word / Office temp files
+~$*.docx
+~$*.xlsx
+
+# Zenflow internal
+.zenflow/
+
+ResearchParse/

@@ -1,0 +1,28 @@
+# Research Paper Summarizer - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+streamlit>=1.28.0
+
+# Deep Learning & NLP
+transformers>=4.35.0
+torch>=2.0.0
+
+# PDF Processing
+PyPDF2>=3.0.1
+
+# Image generation (concept map)
+Pillow>=10.0.0
+
+# Evaluation Metrics
+rouge-score>=0.1.2
+
+# Language Detection
+langdetect>=1.0.9
+
+# Audio Generation
+gTTS>=2.4.0
+
+# Note: First run will download BART model (~1.5GB)
+# GPU support: Install torch with CUDA for faster inference
+# pip install torch --index-url https://download.pytorch.org/whl/cu118
